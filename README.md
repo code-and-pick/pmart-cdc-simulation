@@ -6,9 +6,9 @@
 
 **8,600평 중앙 물류센터를 3D 로 짓고, MFC 로 보낼 상품을 피킹 · 상차합니다**
 
-<img src="docs/images/readme/tech-stack.png" width="820" alt="아키텍처 — 기술 스택">
+<a href="https://github.com/code-and-pick"><img src="https://img.shields.io/badge/PMart_%EC%86%8C%EA%B0%9C-7C5CFF?style=for-the-badge&logo=github&logoColor=white" alt="PMart 소개"></a> <a href="https://github.com/code-and-pick/pmart-backend"><img src="https://img.shields.io/badge/%EB%B0%B1%EC%97%94%EB%93%9C-2B3150?style=for-the-badge&logo=springboot&logoColor=white" alt="백엔드"></a> <a href="https://github.com/code-and-pick/pmart-clients"><img src="https://img.shields.io/badge/%EC%95%B1%C2%B7%EC%9B%B9-2B3150?style=for-the-badge&logo=flutter&logoColor=white" alt="앱·웹"></a> <a href="https://github.com/code-and-pick/pmart-mfc-simulation"><img src="https://img.shields.io/badge/MFC_%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-2B3150?style=for-the-badge&logo=threedotjs&logoColor=white" alt="MFC 시뮬레이터"></a> <a href="https://github.com/code-and-pick/pmart-rider-simulation"><img src="https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EB%8D%94_%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-2B3150?style=for-the-badge&logo=kakaotalk&logoColor=white" alt="라이더 시뮬레이터"></a>
 
-[PMart 소개](https://github.com/code-and-pick) &nbsp;·&nbsp; [백엔드](https://github.com/code-and-pick/pmart-backend) &nbsp;·&nbsp; [앱·웹](https://github.com/code-and-pick/pmart-clients) &nbsp;·&nbsp; [MFC 시뮬레이터](https://github.com/code-and-pick/pmart-mfc-simulation) &nbsp;·&nbsp; [라이더 시뮬레이터](https://github.com/code-and-pick/pmart-rider-simulation)
+<img src="docs/images/readme/tech-stack.png" width="820" alt="아키텍처 — 기술 스택">
 
 <br>
 
