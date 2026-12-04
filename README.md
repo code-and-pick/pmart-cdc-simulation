@@ -96,14 +96,9 @@ npm run dev        # 브라우저에서 http://localhost:5182
 
 ## 🖥️ 화면 구성
 
-[MFC 시뮬레이터](https://github.com/code-and-pick/pmart-mfc-simulation)와 같은 틀을 씁니다.
+<p align="center"><img src="docs/images/readme/screen.png" width="820" alt="DC 시뮬레이터 화면 구성 — 시계·배속, 층 선택, 운영 조건, 3D 현장, 작업 상태판, 작업자·칸 클릭"></p>
 
-- **위** — 시계 · 배속 · 층 선택(5F · 6F · 7F)
-- **왼쪽** — 운영 조건(인원 등)
-- **오른쪽** — 지표 · 작업 상태판 · 로그
-- **작업자를 클릭**하면 그 사람의 PDA 화면이, **선반 칸을 클릭**하면 칸에 든 재고가 뜹니다
-
-MFC 시뮬레이터와 다른 점은 다루는 일입니다. MFC 는 주문을 포장해 라이더에게 넘기고, DC 는 **MFC 로 보낼 상품을 담아 트럭에 싣습니다.** 그래서 라이더 대신 트럭과 기사가 나옵니다.
+[MFC 시뮬레이터](https://github.com/code-and-pick/pmart-mfc-simulation)와 같은 틀에, 라이더 대신 **트럭과 기사**가 나옵니다.
 
 ## 📂 코드 구조
 
