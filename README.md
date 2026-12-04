@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="docs/images/readme/cdc-hero.gif" width="820" alt="칠곡 DC 3D 가상 현장과 DC 작업자 PDA">
+<img src="docs/images/readme/cdc-hero.webp" width="820" alt="칠곡 DC 3D 가상 현장과 DC 작업자 PDA">
 
 </div>
 
@@ -26,7 +26,7 @@
 
 **실제 DC 작업자 PDA 로 박스를 찍으면 3D 현장에 바로 반영**
 
-<img src="docs/images/readme/cdc-sync.gif" width="760" alt="DC 작업자 PDA 박스 스캔과 DC 시뮬레이터">
+<img src="docs/images/readme/cdc-sync.webp" width="760" alt="DC 작업자 PDA 박스 스캔과 DC 시뮬레이터">
 
 </div>
 
@@ -39,7 +39,7 @@
 <td width="33%" valign="top">
 
 ### 5층 · 상온 + 냉동
-음료 · 상자 같은 무거운 상온 상품과 냉동식품
+무거운 상온 상품과 냉동식품
 
 - 냉동은 **불빛이 담을 칸을 알려 주는 선반(DPS)**
 - 상자는 **자동 분류기(휠소터)** 가 MFC 별로 나눔
@@ -60,6 +60,7 @@
 휴지 · 세제 같은 비식품
 
 - **로봇 창고(오토스토어)** 가 상품통을 작업자 앞까지 가져옴
+- 작업자는 걸어 다니지 않고 **제자리에서 꺼내 담기만** 함
 
 </td>
 </tr>
