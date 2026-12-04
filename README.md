@@ -21,6 +21,8 @@
 > **DC(중앙 물류센터)** 는 여러 동네 MFC 에 상품을 채워 주는 큰 창고입니다.<br>
 > 이 시뮬레이터는 칠곡 DC 를 3D 로 돌려, MFC 보충 요청이 **피킹 → 분류 → 상차 → 출발**까지 서버에서 제대로 처리되는지 확인합니다.
 
+<sub>📖 <b>TRF</b> MFC 보충 요청 한 건 &nbsp;·&nbsp; <b>Wave</b> 요청을 묶은 작업 단위 &nbsp;·&nbsp; <b>FEFO</b> 유통기한 빠른 것부터 &nbsp;·&nbsp; <b>DAS/DPS</b> 불·숫자로 담을 칸을 알려 주는 분류 설비</sub>
+
 <table>
 <tr>
 <td align="center" width="25%">
@@ -49,8 +51,6 @@
 </td>
 </tr>
 </table>
-
-<sub>📖 <b>TRF</b> MFC 보충 요청 한 건 &nbsp;·&nbsp; <b>Wave</b> 요청을 묶은 작업 단위 &nbsp;·&nbsp; <b>FEFO</b> 유통기한 빠른 것부터 &nbsp;·&nbsp; <b>DAS/DPS</b> 불·숫자로 담을 칸을 알려 주는 분류 설비</sub>
 
 > [!TIP]
 > MFC 요청 하나는 **트럭 한 번에** 실려 나갑니다. 상품을 담고 싣는 동안에는 DC 재고가 그대로이고, 트럭이 **실제로 출발할 때** 줄어듭니다. 서버와 같은 규칙입니다.
