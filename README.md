@@ -151,8 +151,10 @@ server/        개발 서버 플러그인 (시험 계정 로그인)
 test/          테스트 (Vitest)
 ```
 
-## 📚 더 읽을거리
+## 📑 설계 · 개발 기록
 
-- [설계 문서](docs/design/cdc-design.md) — 층 배치 · 설비 · 작업 방식을 어떻게, 왜 정했는지
-- [백엔드 요청 목록](docs/backend-requests.md) — 서버에 필요한 것들
-- [작업 일지](docs/worklog/) — 날짜별 진행 기록
+| 문서 | 볼 수 있는 것 |
+|---|---|
+| [센터 설계](docs/design/cdc-design.md) | 층 배치 · 설비 · 작업 방식을 실제 자료로 정한 근거 |
+| [백엔드 협업 요청서](docs/backend-requests.md) | 서버에 필요한 것들 |
+| [작업 일지](docs/worklog/) | 날마다 무엇을 만들고 어떻게 검증했는지 |
